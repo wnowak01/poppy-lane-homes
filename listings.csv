@@ -1,0 +1,7 @@
+title,city,house_age,area_income_k,rooms,bedrooms,people,asking_price,photo,roof,palm
+Hillside Craftsman,Oakland,45,52,6.0,1.05,2.6,265000,listing1.jpg,gable,no
+Sunset District Flat,San Francisco,50,58,4.8,1.05,2.4,299000,listing2.jpg,flat,no
+Mission Hills Ranch,San Diego,30,48,5.6,1.08,2.9,239000,listing3.jpg,low,yes
+Midtown Two-Story,Sacramento,20,42,6.2,1.10,2.8,109000,listing4.jpg,gable,no
+Desert Modern,Palm Springs,15,38,5.9,1.15,2.2,159000,listing5.jpg,flat,yes
+Ocean Park Cottage,Santa Monica,40,68,4.9,1.05,2.3,389000,listing6.jpg,gable,yes
